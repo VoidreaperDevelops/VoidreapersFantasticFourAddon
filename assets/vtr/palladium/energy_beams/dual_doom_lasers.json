@@ -1,0 +1,84 @@
+[
+    {
+        "type": "palladium:laser",
+        "body_part": "right_arm",
+        "glow_color": "#135001",
+        "core_color": "#3DFF02",
+        "rainbow": false,
+        "glow_opacity": 1,
+        "core_opacity": 1,
+        "bloom": 2,
+        "size": 2,
+        "normal_transparency": false,
+        "rotation": 2,
+        "rotation_speed": 3,
+        "visibility": {
+            "first_person": false,
+            "third_person": true
+        },
+        "offset": [
+            -1,
+            -10,
+            0
+        ]
+    },
+        {
+            "type": "palladium:laser",
+            "body_part": "left_arm",
+            "glow_color": "#135001",
+            "core_color": "#3DFF02",
+            "rainbow": false,
+            "glow_opacity": 1,
+            "core_opacity": 1,
+            "bloom": 2,
+            "size": 2,
+            "normal_transparency": false,
+            "rotation": 2,
+            "rotation_speed": 3,
+            "visibility": {
+                "first_person": false,
+                "third_person": true
+            },
+            "offset":[
+                1,
+                -10,
+                0
+            ]
+        },
+        {
+        "type": "palladium:laser",
+        "body_part": "right_arm",
+        "glow_color": "#135001",
+        "core_color": "#3DFF02",
+        "rainbow": false,
+        "glow_opacity": 1,
+        "core_opacity": 1,
+        "bloom": 2,
+        "size": 2,
+        "normal_transparency": false,
+        "rotation": 2,
+        "rotation_speed": 3,
+        "visibility": {
+            "first_person": true,
+            "third_person": false
+        }
+    },
+    {
+            "type": "palladium:laser",
+            "body_part": "left_arm",
+            "glow_color": "#135001",
+            "core_color": "#3DFF02",
+            "rainbow": false,
+            "glow_opacity": 1,
+            "core_opacity": 1,
+            "bloom": 2,
+            "size": 2,
+            "normal_transparency": false,
+            "rotation": 2,
+            "rotation_speed": 3,
+            "visibility": {
+                "first_person": true,
+                "third_person": false
+        }
+    }       
+]

@@ -2,27 +2,38 @@
     "name": "Doom",
     "persistent_data": true,
     "background": "minecraft:textures/block/lime_wool.png",
-    "icon": "minecraft:lime_candle",
+    "icon": "vtr:textures/icons/doom_power.png",
     "gui_display_type": "tree",
     "abilities": {
-        "test_dummy": {
-            "type": "palladium:dummy",
-            "icon": "minecraft:emerald",
-            "title": "null",
+        "dual_doom_lasers": {
+            "type": "palladium:energy_beam",
+            "icon": "vtr:textures/icons/doom_laser.png",
+            "title": "Doom Lasers",
             "bar_color": "lime",
-            "hidden": false,
-            "hidden_in_bar": false,
             "list_index": -1,
-            "gui_position": "null",
-            "description": "null",
+            "gui_position": [0, 0],
+            "description": "The magic Lasers of the legendary Doctor Doom",
+            "energy_beam": "vtr:dual_doom_lasers",
+            "damage_type": "null",
+            "damage": 20,
+            "max_distance": 25,
+            "speed": 0.8,
+            "set_on_fire_seconds": 0,
+            "cause_fire": false,
+            "smelt_blocks": false,
+            "commands_on_block_hit": [
+                "execute if block ~ ~-1 ~ minecraft:grass_block run setblock ~ ~-1 ~ minecraft:podzol"
+            ],
+            "commands_on_entity_hit": [
+                "execute positioned ~ ~ ~ run effect give @e[limit=1,distance=..2] minecraft:wither 5 2 true"
+            ],
             "conditions": {
                 "enabling": [
                                         {
-                                            "type": "palladium:action",
+                                            "type": "palladium:held",
                                             "cooldown": 0,
                                             "key_type": "key_bind",
-                                            "needs_empty_hand": false,
-                                            "allow_scrolling_when_crouching": true
+                                            "needs_empty_hand": false
                                         }
                 ],
                 "unlocking": []
