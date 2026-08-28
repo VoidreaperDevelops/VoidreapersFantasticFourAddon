@@ -1,0 +1,13 @@
+{
+    "schemaVersion": 1,
+    "authors": [
+        "VoidreaperDevelops"
+    ],
+    "environment": "*",
+    "id": "vtr",
+    "version": "1.0.0",
+    "name": "Voidreapers Fantastic Four addon",
+    "description": "a Palladium addon that adds the Fantastic Four and all the characters and powers to Minecraft",
+    "icon": "logo.png",
+    "license": "All rights reserved"
+}

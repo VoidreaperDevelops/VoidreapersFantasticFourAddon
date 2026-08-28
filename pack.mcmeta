@@ -1,0 +1,13 @@
+{
+    "pack": {
+        "id": "vtr",
+        "pack_format": 15,
+        "description": "a Palladium addon that adds the Fantastic Four and all the characters and powers to Minecraft",
+        "version": "1.0.0"
+    },
+    "dependencies": {
+        "common": {},
+        "fabric": {},
+        "forge": {}
+    }
+}
