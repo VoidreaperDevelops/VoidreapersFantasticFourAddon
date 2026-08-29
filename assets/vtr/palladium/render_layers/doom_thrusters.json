@@ -1,0 +1,8 @@
+{
+    "type": "palladium:thrusters",
+    "color": "#21A700",
+    "right_arm": true,
+    "left_arm": true,
+    "right_leg": true,
+    "left_leg": true
+}

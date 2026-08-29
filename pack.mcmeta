@@ -8,6 +8,7 @@
     "dependencies": {
         "common": {},
         "fabric": {},
-        "forge": {}
+        "forge": {},
+        "pantheonsent": {}
     }
 }
