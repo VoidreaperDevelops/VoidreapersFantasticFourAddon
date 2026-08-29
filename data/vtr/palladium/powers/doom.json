@@ -31,7 +31,7 @@
                 "enabling": [
                                 {
                                     "type": "palladium:held",
-                                    "cooldown": 30,
+                                    "cooldown": 20,
                                     "key_type": "key_bind",
                                     "needs_empty_hand": true
                                 }
@@ -83,56 +83,38 @@
             }
         },
         "doom_blast": {
-            "type": "palladium:projectile",
+            "type": "palladium:energy_beam",
             "icon": "vtr:textures/icons/doom_blast.png",
-            "title": "Doom Blast",
-            "bar_color": "lime",
+            "title": "null",
+            "bar_color": "light_gray",
             "hidden": false,
             "hidden_in_bar": false,
             "list_index": 1,
             "gui_position": "null",
             "description": "null",
-            "entity_type": "minecraft:snowball",
-            "entity_data": "null",
-            "inaccuracy": 0,
-            "velocity": 1.5,
-            "damage_from_player": false,
-            "ignore_player_movement": false,
-            "conditions": {
-                "enabling": [
-                                {
-                                    "type": "palladium:action",
-                                    "cooldown": 0,
-                                    "key_type": "key_bind",
-                                    "needs_empty_hand": false,
-                                    "allow_scrolling_when_crouching": true
-                                }
-                ],
-                "unlocking": []
-            }
-        },
-        "doom_blast_functions": {
-            "type": "palladium:command",
-            "icon": "minecraft:command_block",
-            "title": "null",
-            "bar_color": "light_gray",
-            "hidden": true,
-            "hidden_in_bar": true,
-            "list_index": -1,
-            "gui_position": "null",
-            "description": "null",
-            "first_tick_commands": [],
-            "last_tick_commands": [],
-            "commands": [
-                "execute as @e[type=snowball] at @s run particle minecraft:happy_villager ~ ~ ~ 0.1 0.1 0.1 0 8",
-                "execute as @e[type=snowball] at @s unless block ~ ~-1 ~ air run summon minecraft:tnt ~ ~ ~"
+            "energy_beam": "vtr:doom_blast",
+            "damage_type": "null",
+            "damage": 8,
+            "max_distance": 10,
+            "speed": 0.5,
+            "set_on_fire_seconds": 0,
+            "cause_fire": false,
+            "smelt_blocks": false,
+            "commands_on_block_hit": [
+                "summon tnt ~ ~ ~"
+            ],
+            "commands_on_entity_hit": [
+                "summon tnt ~ ~ ~"
             ],
             "conditions": {
                 "enabling": [
-                                        {
-                                            "type": "palladium:ability_enabled",
-                                            "ability": "ability_id"
-                                        }
+                     
+                                         {
+                                             "type": "palladium:held",
+                                             "cooldown": 4,
+                                             "key_type": "key_bind",
+                                             "needs_empty_hand": false
+                                         }
                 ],
                 "unlocking": []
             }
