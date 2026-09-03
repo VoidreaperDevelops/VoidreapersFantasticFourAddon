@@ -10,7 +10,7 @@
             "icon": "vtr:textures/icons/doom_laser.png",
             "title": "Doom Lasers",
             "bar_color": "lime",
-            "list_index": 0,
+            "list_index": 1,
             "gui_position": [0, 0],
             "description": "have the power to shoot 2 almighty lasers that decay almost anything they touch",
             "energy_beam": "vtr:doom_lasers",
@@ -85,11 +85,11 @@
         "doom_blast": {
             "type": "palladium:energy_beam",
             "icon": "vtr:textures/icons/doom_blast.png",
-            "title": "null",
-            "bar_color": "light_gray",
+            "title": "Doom Blast",
+            "bar_color": "lime",
             "hidden": false,
             "hidden_in_bar": false,
-            "list_index": 1,
+            "list_index": 2,
             "gui_position": "null",
             "description": "null",
             "energy_beam": "vtr:doom_blast",
@@ -108,13 +108,12 @@
             ],
             "conditions": {
                 "enabling": [
-                     
-                                         {
-                                             "type": "palladium:held",
-                                             "cooldown": 4,
-                                             "key_type": "key_bind",
-                                             "needs_empty_hand": false
-                                         }
+                                {
+                                    "type": "palladium:held",
+                                    "cooldown": 4,
+                                    "key_type": "key_bind",
+                                    "needs_empty_hand": false
+                                }
                 ],
                 "unlocking": []
             }
@@ -140,6 +139,34 @@
                                 {
                                     "type": "palladium:ability_enabled",
                                     "ability": "doom_lasers"
+                                }
+                ],
+                "unlocking": []
+            }
+        },
+        "doom_punch": {
+            "type": "palladium:command",
+            "icon": "minecraft:command_block",
+            "title": "null",
+            "bar_color": "light_gray",
+            "hidden": false,
+            "hidden_in_bar": false,
+            "list_index": 0,
+            "gui_position": "null",
+            "description": "null",
+            "first_tick_commands": [],
+            "last_tick_commands": [],
+            "commands": [
+                "effect give @s strength 1 5 true"
+            ],
+            "conditions": {
+                "enabling": [
+                                {
+                                    "type": "palladium:action",
+                                    "cooldown": 45,
+                                    "key_type": "key_bind",
+                                    "needs_empty_hand": false,
+                                    "allow_scrolling_when_crouching": true
                                 }
                 ],
                 "unlocking": []

@@ -1,0 +1,5 @@
+{
+    "type": "palladium:skin_overlay",
+    "render_type": "glow",
+    "textures": "vtr:textures/models/doom_punch.png"
+}
